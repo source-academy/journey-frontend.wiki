@@ -14,6 +14,9 @@ To support a worldwide community of learners and developers for programming cour
 * [Agile](https://en.wikipedia.org/wiki/Agile_software_development)
 
 # List of Features (tentative)
+* All features of the current Source Academy (cadet-frontend)
+* Better look-and-feel on mobile devices
+* Full-screen mode for components with easy switch between normal and full-screen
 * Localization: the system should be developed so that it is easy to translate it to different languages (for example, check out [react-localization](https://www.npmjs.com/package/react-localization))
 * Admin dashboard
 * Improved game experience
